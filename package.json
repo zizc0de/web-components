@@ -1,0 +1,67 @@
+{
+  "name": "tada-ui",
+  "version": "0.1.0",
+  "description": "UI component library for TADA design system",
+  "author": "zizcode",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zizc0de/web-components.git"
+  },
+  "type": "module",
+  "main": "./dist/main.js",
+  "exports": {
+    ".": {
+      "import": {
+        "default": "./dist/main.js"
+      }
+    },
+    "./my-element": {
+      "import": {
+        "default": "./dist/components/my-element/my-element.component.js"
+      }
+    }
+  },
+  "types": "./dist/main.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --p ./tsconfig-build.json && vite build",
+    "lint": "biome check",
+    "lint:fix": "biome check --write --unsafe",
+    "pre-commit": "lint-staged",
+    "husky": "husky"
+  },
+  "keywords": ["web components", "custom elements", "components"],
+  "browserslist": [
+    ">0.5%",
+    "last 3 versions",
+    "supports es6-module",
+    "supports css-grid",
+    "not dead"
+  ],
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@types/node": "^22.10.6",
+    "autoprefixer": "^10.4.20",
+    "glob": "^11.0.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.3.0",
+    "postcss": "^8.5.1",
+    "sass": "^1.83.4",
+    "standard-version": "^9.5.0",
+    "tailwindcss": "^3.4.17",
+    "ts-lit-plugin": "^2.0.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  },
+  "engines": {
+    "node": ">= 22.13.0",
+    "pnpm": "10"
+  },
+  "packageManager": "pnpm@10.0.0+sha512.b8fef5494bd3fe4cbd4edabd0745df2ee5be3e4b0b8b08fa643aa3e4c6702ccc0f00d68fa8a8c9858a735a0032485a44990ed2810526c875e416f001b17df12b"
+}
